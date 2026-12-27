@@ -55,8 +55,8 @@ site-abraham-lincoln/
 - Emojis visuais foram substituídos por ícones SVG institucionais armazenados em `assets/icons/`.
 - Os cards dos professores agora detalham suas áreas de atuação.
 - Foram criados campos de contato profissional:
-  - Henrique: WhatsApp (aguardando número).
-  - Fernando: LinkedIn (aguardando URL).
+  - Henrique: contato pela instituição.
+  - Fernando: LinkedIn profissional.
 - A página de alunos foi preparada para receber novas turmas em blocos separados.
 
 ### Como inserir os contatos quando forem enviados
@@ -76,8 +76,8 @@ Para LinkedIn:
 ## Atualizações da versão 3
 - Foto de Fernando Holtz Ventura substituída pela nova foto profissional enviada.
 - Contatos profissionais ativados:
-  - Henrique Pereira Costa: WhatsApp +55 41 9983-8592.
-  - Fernando Holtz Ventura: celular +55 41 98790-2852 e LinkedIn profissional.
+  - Henrique Pereira Costa: WhatsApp [contato pela instituição].
+  - Fernando Holtz Ventura: celular [contato pela instituição] e LinkedIn profissional.
 - Página de alunos separada em 3ª série e 2ª série.
 - Página de projetos ampliada a partir do conteúdo do banner acadêmico e do arquivo de alterações.
 - Metodologia diferencia explicitamente o experimento escolar da pesquisa científica de referência.
